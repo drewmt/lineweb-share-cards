@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Shareable Quote Images & Social Cards – Lineweb Share Cards
  * Description:       Create branded social images from posts and products in Image Studio, or add shareable quote and product cards with Gutenberg.
- * Version:           0.2.0
+ * Version:           0.2.1
  * Requires at least: 6.9
  * Requires PHP:      8.3
  * Author:            Lineweb
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LINEWEB_SHARE_CARDS_VERSION', '0.2.0' );
+define( 'LINEWEB_SHARE_CARDS_VERSION', '0.2.1' );
 define( 'LINEWEB_SHARE_CARDS_FILE', __FILE__ );
 define( 'LINEWEB_SHARE_CARDS_DIR', __DIR__ );
 define( 'LINEWEB_SHARE_CARDS_URL', plugin_dir_url( __FILE__ ) );

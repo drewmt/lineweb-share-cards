@@ -3,31 +3,11 @@
   "files": [
     {
       "path": ".github/workflows/quality.yml",
-      "sha256": "b513cb4d05d973a79d4c7ba845c6f6c06ab6b5ff6ef212028d33f9a2993c61ab"
+      "sha256": "b0228762ee32634da364666758ddfc488568b899820b07a0164f42ba1d5d0dfa"
     },
     {
       "path": ".gitignore",
       "sha256": "61ea6466c785645c29ba122c6405fd349e0c0721f0285802f13a08180a9cb2c3"
-    },
-    {
-      "path": "CHANGELOG.md",
-      "sha256": "7b3f4acf2e22dcb50d1045a2bb2f0f50077862fbed52810e1703fe0584694ee8"
-    },
-    {
-      "path": "LICENSE",
-      "sha256": "e8aa9b9f83a05d23356b4b5430549340ddafc0ec5d1edecd21d3d15d4e337180"
-    },
-    {
-      "path": "README.md",
-      "sha256": "03cb9c0d45fcc2703f9d52cf302297c905dc6e5fb5f52503e58909b43a8ea9e8"
-    },
-    {
-      "path": "SECURITY.md",
-      "sha256": "1291a31817a01e93ba442c668d1daa71e3e961624a0e5b19b356e4310f5af972"
-    },
-    {
-      "path": "SUPPORT.md",
-      "sha256": "9be0c8063aa5321fbcb67a4ec7c74e543755bc0ba8442a635de10d043428cd6d"
     },
     {
       "path": "assets/admin.css",
@@ -51,7 +31,7 @@
     },
     {
       "path": "build/share-card/index.asset.php",
-      "sha256": "3a00c319682b48723254622dbd80a8c01e06ee46709b7bdedf9083ed48b277bc"
+      "sha256": "3f7d2333ca68d83d106bc9dff1c75073d64da4922b2488d142af62d01845b007"
     },
     {
       "path": "build/share-card/index.css",
@@ -59,7 +39,7 @@
     },
     {
       "path": "build/share-card/index.js",
-      "sha256": "89ba5414b3228fbb21c3cf0a2182c9bc3e50a8c3f0c4e30b92fe78e93b461761"
+      "sha256": "e4cb4b72b0057ac59a51041abf05b8b8b3e2808e579a5e8d4c991a9d55db1f96"
     },
     {
       "path": "build/share-card/render.php",
@@ -75,11 +55,11 @@
     },
     {
       "path": "build/share-card/view.asset.php",
-      "sha256": "a8674f317928bb56961f5b9e7bac3a0a9e289ebdd1bf787b35eb00d76b9bb299"
+      "sha256": "65c4fbfcca6506b260c2dfa3c7662a210036ad18eb5a0c2f1947644055c73e79"
     },
     {
       "path": "build/share-card/view.js",
-      "sha256": "88ab0c4ed82fc5d5a8e3d0295eae129a23c5e67a46b0b9df8df7624321a4ca44"
+      "sha256": "41b2399d35b87f8dd7774c2f24a3ad2fa0dc371df3348a6b0320803ac3beeb80"
     },
     {
       "path": "build/studio/index-rtl.css",
@@ -87,7 +67,7 @@
     },
     {
       "path": "build/studio/index.asset.php",
-      "sha256": "ed64fe93538c213a72a4a45365aa226519415ac3b2a083aa3f54999eb4922e67"
+      "sha256": "44e1e4f0950d4ac2f99032bcf2b60fb38e9dba334242d909bea5004424671e6b"
     },
     {
       "path": "build/studio/index.css",
@@ -95,7 +75,11 @@
     },
     {
       "path": "build/studio/index.js",
-      "sha256": "c1139308fbf3e3dce2f75fb010614294112809b0af8516847ba30a50e6225a28"
+      "sha256": "bf0eb783bd19d8c1f0c2efe55b12290717adfc1ea2e9d5fd160cce593a84be4a"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "a78c91721d5d24ee21374561dfef4494d78bc5332a6d77f837596870d2e65131"
     },
     {
       "path": "includes/admin-page.php",
@@ -114,22 +98,6 @@
       "sha256": "6fe42def465fd4f4f7e58f544bef2a13a2f449713f15e7f782cfd1be1fd3a1b9"
     },
     {
-      "path": "languages/lineweb-share-cards-el-lineweb-share-cards-share-card-editor-script.json",
-      "sha256": "320bd39c6e2523faea0ed351d3a7213616035d251afb3d5151e9fc2a9fd773f5"
-    },
-    {
-      "path": "languages/lineweb-share-cards-el-lineweb-share-cards-studio.json",
-      "sha256": "14f994516b68922beb671f0583cc1b93a1cb02f81bee8fca3566a7dcdf3784c0"
-    },
-    {
-      "path": "languages/lineweb-share-cards-el.mo",
-      "sha256": "b1b25d837c16dd47eacf82896939d424b52db5307aec38d33144d69470ea129d"
-    },
-    {
-      "path": "languages/lineweb-share-cards-el.po",
-      "sha256": "a8510b3014b2c963359440dd83113fe2c411a4e3b6b8b3457fc51a9b710bbc6c"
-    },
-    {
       "path": "languages/lineweb-share-cards-el_GR-lineweb-share-cards-share-card-editor-script.json",
       "sha256": "d7f3b0a1ecc29c6b54f0e361bdbe0ad6edbfb7873b94eda79ad46a32c4c80391"
     },
@@ -146,28 +114,56 @@
       "sha256": "dba20066b50a045e153e8d8eb531552839012d88c72150249f23d871227b2129"
     },
     {
+      "path": "languages/lineweb-share-cards-el-lineweb-share-cards-share-card-editor-script.json",
+      "sha256": "320bd39c6e2523faea0ed351d3a7213616035d251afb3d5151e9fc2a9fd773f5"
+    },
+    {
+      "path": "languages/lineweb-share-cards-el-lineweb-share-cards-studio.json",
+      "sha256": "14f994516b68922beb671f0583cc1b93a1cb02f81bee8fca3566a7dcdf3784c0"
+    },
+    {
+      "path": "languages/lineweb-share-cards-el.mo",
+      "sha256": "b1b25d837c16dd47eacf82896939d424b52db5307aec38d33144d69470ea129d"
+    },
+    {
+      "path": "languages/lineweb-share-cards-el.po",
+      "sha256": "a8510b3014b2c963359440dd83113fe2c411a4e3b6b8b3457fc51a9b710bbc6c"
+    },
+    {
       "path": "languages/lineweb-share-cards.pot",
       "sha256": "db55126ad297190ebad9167d397d6815459e202366211ef9b7a3d2e727ed56ed"
     },
     {
+      "path": "LICENSE",
+      "sha256": "e8aa9b9f83a05d23356b4b5430549340ddafc0ec5d1edecd21d3d15d4e337180"
+    },
+    {
       "path": "lineweb-share-cards.php",
-      "sha256": "8bd442732324ccbd62c1e437059a5fad27925ea7b87af78374eada734464bc29"
+      "sha256": "2cd2daa7a323ba613982e4008801a1b50d2244c3ceb4353e68bd7698f4beed58"
     },
     {
       "path": "package-lock.json",
-      "sha256": "1d12e0c7a4b8e58b403dc6f7f859abe11b1ea18f60aa63bccf937e81a1c121ec"
+      "sha256": "5128243295fe49c3c1c5fa3a5ceb589c65e7703f0c34b846c0e926f43f73538e"
     },
     {
       "path": "package.json",
-      "sha256": "c17736952237e76fcfd586c32622d61da45310bceb3da69079ebfe9209fc5f39"
+      "sha256": "f5d9715d35356e5c2e901af7cea1ffe432cb3fbb1e2c04b293b011909152e744"
     },
     {
       "path": "playwright.config.ts",
       "sha256": "8b68f3cc1db5ec7ccbaaa4b51e446bf1492ce8df7035cd4e729bf69dea988be9"
     },
     {
+      "path": "README.md",
+      "sha256": "03cb9c0d45fcc2703f9d52cf302297c905dc6e5fb5f52503e58909b43a8ea9e8"
+    },
+    {
       "path": "readme.txt",
-      "sha256": "de27612b7bf2d6a87d4f589945f9b9f8df237d8937ba5617707c086e735b3900"
+      "sha256": "d52797f365260ae3d9ce08effd889bcee43e982df616840b2a66c29229b31e54"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "1291a31817a01e93ba442c668d1daa71e3e961624a0e5b19b356e4310f5af972"
     },
     {
       "path": "specs/browser-problems.ts",
@@ -195,7 +191,7 @@
     },
     {
       "path": "src/share-card/edit.js",
-      "sha256": "8ebe3bbd5278d5e6fa280f84cd5823728ec8ab3be0dd1413f3a61d72c8f13e61"
+      "sha256": "5548468d69062406f4ed47908e2434bceefd1978e6140a727fc9a18b82421c52"
     },
     {
       "path": "src/share-card/editor.scss",
@@ -219,7 +215,7 @@
     },
     {
       "path": "src/shared/canvas-renderer.js",
-      "sha256": "8195f9c868af9ee9f76dd61294b373cc3e59cbe70ac9ff0f610af0805903475f"
+      "sha256": "da11abd6bcf5af93c474b42347e06bdebd575e822ecf2fe4b03a1caecac67bf8"
     },
     {
       "path": "src/shared/card-model.js",
@@ -227,7 +223,7 @@
     },
     {
       "path": "src/shared/card-model.test.js",
-      "sha256": "7807974fb7d717c5d3c04751065b36b8eed655503a0b871e97f43088587c05ee"
+      "sha256": "d47a93f77e0eb203c5d0aefc98ca545b49af62b254c54bf550d159963e30c522"
     },
     {
       "path": "src/shared/product-catalog.js",
@@ -239,15 +235,19 @@
     },
     {
       "path": "src/shared/zip.test.js",
-      "sha256": "b7ae7c114d3aad900b730ab6e2e3466563cc23b9a68953c04a61b8745e41ed15"
+      "sha256": "2686350e2301464b075676c41ce91dda3407c3fc7c317c14a0110eaa6b517349"
     },
     {
       "path": "src/studio/index.js",
-      "sha256": "6bd8582bc50d109016573aa1c45908aaa5d3168d16dbe0d828b8639213e84caa"
+      "sha256": "9eb0250589b6c743756fd8f2914a7dc456887e2675b1efd1ba82a43fe8eb686d"
     },
     {
       "path": "src/studio/index.scss",
       "sha256": "9ee716fec59bef8cabe00c8bc4f25fedca5a72c86cef121bf20790ba6a59fb49"
+    },
+    {
+      "path": "SUPPORT.md",
+      "sha256": "9be0c8063aa5321fbcb67a4ec7c74e543755bc0ba8442a635de10d043428cd6d"
     },
     {
       "path": "tests/php/run.php",
@@ -288,6 +288,10 @@
     {
       "path": "tools/write-ci-wp-env.mjs",
       "sha256": "5e6c5d4d18c8ee01f17446ac18adb2566afd2d601e663e67d522dc56a545f38a"
+    },
+    {
+      "path": "vitest.config.mjs",
+      "sha256": "97a8c73b756dcf4e4b1f024a49e829fd9888c0853bc0583f4c85fa88ada3f681"
     },
     {
       "path": "webpack.config.js",

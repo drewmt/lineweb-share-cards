@@ -1,1 +1,7 @@
-<?php return array('dependencies' => array(), 'version' => '88ab0c4ed82fc5d5a8e3', 'type' => 'module');
+<?php return array(
+	'dependencies' => array(
+		
+	),
+	'version' => '41b2399d35b87f8dd777',
+	'type' => 'module'
+);

@@ -1,6 +1,6 @@
 {
   "name": "lineweb-share-cards",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "releaseDate": "2026-09-08 00:00+0000",
   "description": "A WordPress social image studio and shareable quote card block with optional WooCommerce product data.",
   "author": "Lineweb",
@@ -17,7 +17,7 @@
     "lint:php": "find . -path ./node_modules -prune -o -path ./build -prune -o -name '*.php' -exec php -l {} +",
     "plugin-zip": "wp-scripts plugin-zip",
     "test:e2e": "playwright test --config playwright.config.ts",
-    "test:unit": "wp-scripts test-unit-js --runInBand --no-watchman && php tests/php/run.php"
+    "test:unit": "wp-scripts test-unit-js --run && php tests/php/run.php"
   },
   "dependencies": {
     "@wordpress/api-fetch": "^7.52.0",
@@ -37,9 +37,18 @@
     "readme.txt"
   ],
   "devDependencies": {
+    "@wordpress/theme": "5.1.0",
     "@playwright/test": "^1.62.1",
     "@wordpress/e2e-test-utils-playwright": "^1.52.0",
-    "@wordpress/env": "latest",
-    "@wordpress/scripts": "^34.0.0"
+    "@wordpress/env": "12.3.0",
+    "@wordpress/scripts": "37.3.0",
+    "typescript": "5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "@wp-playground/storage": {
+      "isomorphic-git": "1.38.8"
+    }
   }
 }

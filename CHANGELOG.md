@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-07
+
+- Refresh development and packaging tooling and rebuild assets. Card layouts and exports are unchanged.
+
 ## 0.2.0
 
 - Added Social Image Studio with source selection from published articles, pages, and catalog-visible WooCommerce products without changing the original content.

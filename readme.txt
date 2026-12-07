@@ -4,7 +4,7 @@ Tags: social share, quote image, social card, gutenberg, woocommerce
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,6 +117,10 @@ For support, use https://lineweb.gr/contact/ and include the plugin version, Wor
 Report suspected vulnerabilities privately through https://lineweb.gr/contact/. Do not publish credentials or customer data.
 
 == Changelog ==
+
+= 0.2.1 =
+
+* Refresh development and packaging tooling and rebuild assets. Card layouts and exports are unchanged.
 
 = 0.2.0 =
 

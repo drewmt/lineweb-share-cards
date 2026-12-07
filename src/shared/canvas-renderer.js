@@ -394,7 +394,7 @@ export async function renderCard( config, options = {} ) {
 				170 / logo.naturalWidth,
 				64 / logo.naturalHeight,
 				brandWidth / logo.naturalWidth
-		  )
+			)
 		: 0;
 	const logoWidth = logo ? logo.naturalWidth * logoScale : 0;
 	const logoHeight = logo ? logo.naturalHeight * logoScale : 0;
