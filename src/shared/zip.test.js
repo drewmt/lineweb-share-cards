@@ -1,4 +1,4 @@
-/** @jest-environment node */ // eslint-disable-line jsdoc/check-tag-names
+import { describe, expect, it } from 'vitest';
 import { crc32, pngZip } from './zip';
 
 describe( 'social image ZIP', () => {

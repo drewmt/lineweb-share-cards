@@ -76,11 +76,11 @@ function MediaControl( { label, id, url, onSelect, onRemove } ) {
 									? __(
 											'Replace image',
 											'lineweb-share-cards'
-									  )
+										)
 									: __(
 											'Choose image',
 											'lineweb-share-cards'
-									  ) }
+										) }
 							</Button>
 						) }
 					/>

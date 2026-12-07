@@ -20,7 +20,7 @@ jobs:
             - uses: actions/checkout@v7
             - uses: actions/setup-node@v7
               with:
-                  node-version: 22
+                  node-version: 24
                   cache: npm
             - uses: shivammathur/setup-php@v2
               with:
@@ -52,7 +52,7 @@ jobs:
             - uses: actions/checkout@v7
             - uses: actions/setup-node@v7
               with:
-                  node-version: 22
+                  node-version: 24
                   cache: npm
             - run: npm ci --legacy-peer-deps --no-audit --no-fund
             - run: npx playwright install --with-deps chromium
@@ -80,7 +80,7 @@ jobs:
             - uses: actions/checkout@v7
             - uses: actions/setup-node@v7
               with:
-                  node-version: 22
+                  node-version: 24
                   cache: npm
             - run: npm ci --legacy-peer-deps --no-audit --no-fund
             - run: npm run build
@@ -92,8 +92,16 @@ jobs:
               run: node tools/write-ci-wp-env.mjs
             - run: npm run env:start
             - run: npx wp-env run cli wp plugin install /var/www/html/wp-content/lineweb-ci/lineweb-share-cards.zip --activate
-            - run: npx wp-env run cli wp plugin install plugin-check --activate
-            - run: npx wp-env run cli wp plugin check lineweb-share-cards
+            - run: npx wp-env run cli wp plugin is-active lineweb-share-cards
+            - run: npm run env:stop
+            - name: Extract the installed release candidate for Plugin Check
+              run: |
+                  unzip -q lineweb-share-cards.zip -d .ci-release
+                  test -f .ci-release/lineweb-share-cards/lineweb-share-cards.php
+            - uses: wordpress/plugin-check-action@10857da14b6c2246d15402b3e69f777edcf8c12e # v1
+              with:
+                  build-dir: ./.ci-release/lineweb-share-cards
+                  wp-version: latest
             - uses: actions/upload-artifact@v4
               with:
                   name: lineweb-share-cards-release-candidate
@@ -124,7 +132,7 @@ jobs:
             - uses: actions/checkout@v7
             - uses: actions/setup-node@v7
               with:
-                  node-version: 22
+                  node-version: 24
                   cache: npm
             - run: npm ci --legacy-peer-deps --no-audit --no-fund
             - run: npm run build
@@ -135,8 +143,10 @@ jobs:
                   PHP_VERSION: ${{ matrix.php }}
               run: node tools/write-ci-wp-env.mjs
             - run: npm run env:start
-            - run: npm run env:activate
-            - run: npx wp-env run cli wp plugin status lineweb-share-cards
+            - run: npx wp-env run cli wp plugin activate woocommerce
+            - run: npx wp-env run cli wp plugin is-active woocommerce
+            - run: npx wp-env run cli wp plugin activate lineweb-share-cards
+            - run: npx wp-env run cli wp plugin is-active lineweb-share-cards
             - name: Verify server-side block registration
               run: >-
                   npx wp-env run cli wp eval

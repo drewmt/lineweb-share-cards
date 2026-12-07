@@ -56,9 +56,8 @@ if ( root ) {
 			preview.hidden = false;
 			previewBlob = blob;
 			const { width, height } = cardDimensions( config.ratio );
-			root.querySelector(
-				'[data-dimensions]'
-			).textContent = `${ width } × ${ height }`;
+			root.querySelector( '[data-dimensions]' ).textContent =
+				`${ width } × ${ height }`;
 			artboard.setAttribute( 'aria-busy', 'false' );
 			setExportDisabled( exporting );
 			status(
@@ -66,11 +65,11 @@ if ( root ) {
 					? __(
 							'Some text was shortened to fit. Shorten the headline or choose a taller format.',
 							'lineweb-share-cards'
-					  )
+						)
 					: __(
 							'Preview ready. Your download will match this image.',
 							'lineweb-share-cards'
-					  )
+						)
 			);
 		} catch {
 			if ( generation !== revision ) {
@@ -237,11 +236,11 @@ if ( root ) {
 							? __(
 									'ZIP downloaded. Text was shortened in some formats; review each image before posting.',
 									'lineweb-share-cards'
-							  )
+								)
 							: __(
 									'All four formats downloaded in one ZIP.',
 									'lineweb-share-cards'
-							  )
+								)
 					);
 				}
 			} catch {
